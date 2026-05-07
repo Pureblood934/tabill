@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b6e4f" />
+  <title>TA Bill</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles/app.css" />
+  <script src="./config.js" onerror="window.TA_CONFIG_MISSING=true" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="pageTitle">TA Bill — New Claim</h1>
+    <div class="spacer"></div>
+    <span id="syncBadge" class="badge" hidden></span>
+  </header>
+
+  <main id="root" class="root">
+    <div id="routeHost"></div>
+    <p class="muted small" id="apiStatus" style="text-align:center; margin-top:8px;"></p>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
